@@ -1,0 +1,41 @@
+body {
+    background: linear-gradient(135deg, #fefefe, #f0f8ff);
+    font-family: 'Poppins', sans-serif;
+}
+
+h1, h2, h3 {
+    letter-spacing: 0.5px;
+}
+
+.card {
+    border-radius: 1.2rem;
+}
+
+.table {
+    border-radius: 1rem;
+    overflow: hidden;
+}
+
+.table-hover tbody tr:hover {
+    background-color: #e9f7ff;
+    transform: scale(1.01);
+    transition: all 0.2s ease-in-out;
+}
+
+.btn {
+    border-radius: 0.6rem;
+}
+
+.image-card img {
+    max-height: 400px;
+    width: 100%;
+    object-fit: cover;
+}
+
+.welcome-container {
+    min-height: 70vh;
+}
+
+.shadow-lg {
+    box-shadow: 0 10px 25px rgba(0,0,0,0.1) !important;
+}
